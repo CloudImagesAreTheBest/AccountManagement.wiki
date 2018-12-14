@@ -18,4 +18,3 @@ Type
 2.1 Spalten:
 NextNumber
 Type
-
