@@ -1,0 +1,1 @@
+Die Kontenverwaltung basiert auf einer WIN32-Konsoleanwendung und dient zum Verwalten mehrerer Konten.
