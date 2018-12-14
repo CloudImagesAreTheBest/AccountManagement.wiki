@@ -1,1 +1,1 @@
-Welcome to the AccountManagement wiki!
+Die Kontenverwaltung basiert auf einer WIN32-Konsoleanwendung und dient zum Verwalten mehrerer Konten.
