@@ -5,8 +5,8 @@ Die Applikation und die Datenbank stehen in ständiger Verbindung, alle Transakt
 ---
 
 Die Datenbank beinhaltet zwei Tabellen:
-1. Accounts
-1.1 Spalten:
+Accounts
+Spalten:
 ID
 Name
 Number
@@ -14,7 +14,7 @@ Balance
 IsDeleted
 Type
 
-2. NumberRange
-2.1 Spalten:
+NumberRange
+Spalten:
 NextNumber
 Type
